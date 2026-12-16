@@ -1,7 +1,0 @@
-{
-  "name": "grpc-heroes",
-  "version": "1.0.0",
-  "dependencies": {
-    "@grpc/grpc-js": "^1.12.0"
-  }
-}
